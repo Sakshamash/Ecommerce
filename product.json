@@ -1,0 +1,227 @@
+[
+  {
+    "category": "6b09c2b278e4165e15b6148d",
+    "name": "Wireless Noise-Canceling Headphones",
+    "slug": "wireless-noise-canceling-headphones",
+    "description": "Over-ear Bluetooth headphones with active noise cancellation and 30-hour battery life.",
+    "price": 199.99,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b09c2b278e4165e15b6148d",
+    "name": "Mechanical Gaming Keyboard",
+    "slug": "mechanical-gaming-keyboard",
+    "description": "Compact RGB backlit mechanical keyboard with tactile brown switches.",
+    "price": 89.50,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b09c2b278e4165e15b6148d",
+    "name": "4K USB-C Multiport Hub",
+    "slug": "4k-usb-c-multiport-hub",
+    "description": "7-in-1 aluminum adapter with 4K HDMI, USB 3.0 ports, and SD card reader.",
+    "price": 45.00,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b09c2b278e4165e15b6148d",
+    "name": "Ergonomic Wireless Mouse",
+    "slug": "ergonomic-wireless-mouse",
+    "description": "Contoured silent-click wireless mouse with adjustable DPI settings.",
+    "price": 35.99,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b09c2b278e4165e15b6148d",
+    "name": "Portable Bluetooth Speaker",
+    "slug": "portable-bluetooth-speaker",
+    "description": "Waterproof wireless speaker with deep bass and 12-hour playtime.",
+    "price": 59.99,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b09c2b278e4165e15b6148d",
+    "name": "Smart Fitness Watch",
+    "slug": "smart-fitness-watch",
+    "description": "AMOLED display smartwatch tracking heart rate, sleep, and workouts.",
+    "price": 129.00,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b09c2b278e4165e15b6148d",
+    "name": "1080p HD Webcam",
+    "slug": "1080p-hd-webcam",
+    "description": "Clip-on Full HD webcam with dual stereo microphones for video calls.",
+    "price": 49.99,
+    "thumbnail": "https://unsplash.com",
+    "isActive": false
+  },
+  {
+    "category": "6b0b11ab128941f7a2b72736",
+    "name": "Classic Cotton Crewneck T-Shirt",
+    "slug": "classic-cotton-crewneck-t-shirt",
+    "description": "100% organic heavyweight combed cotton everyday t-shirt.",
+    "price": 19.99,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11ab128941f7a2b72736",
+    "name": "Slim Fit Chino Trousers",
+    "slug": "slim-fit-chino-trousers",
+    "description": "Stretch-cotton tailored casual trousers in classic khaki.",
+    "price": 49.50,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11ab128941f7a2b72736",
+    "name": "Water-Resistant Windbreaker Jacket",
+    "slug": "water-resistant-windbreaker-jacket",
+    "description": "Lightweight hooded shell jacket built for rainy and windy commutes.",
+    "price": 79.00,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11ab128941f7a2b72736",
+    "name": "Merino Wool Crew Socks",
+    "slug": "merino-wool-crew-socks",
+    "description": "Breathable, moisture-wicking cushioned everyday crew socks.",
+    "price": 22.00,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11ab128941f7a2b72736",
+    "name": "Fleece Pullover Hoodie",
+    "slug": "fleece-pullover-hoodie",
+    "description": "Soft brushed-fleece interior hoodie with front kangaroo pocket.",
+    "price": 55.00,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11c7128941f7a2b72737",
+    "name": "Canvas Everyday Backpack",
+    "slug": "canvas-everyday-backpack",
+    "description": "Durable water-repellent backpack with padded 15-inch laptop sleeve.",
+    "price": 65.00,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11c7128941f7a2b72737",
+    "name": "Polarized Aviator Sunglasses",
+    "slug": "polarized-aviator-sunglasses",
+    "description": "UV400 polarized lenses with lightweight stainless steel frames.",
+    "price": 39.99,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11c7128941f7a2b72737",
+    "name": "Minimalist Leather Bifold Wallet",
+    "slug": "minimalist-leather-bifold-wallet",
+    "description": "Full-grain leather slim wallet with RFID card protection.",
+    "price": 34.00,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11c7128941f7a2b72737",
+    "name": "Classic Minimalist Wristwatch",
+    "slug": "classic-minimalist-wristwatch",
+    "description": "Quartz movement analog watch with genuine leather strap.",
+    "price": 85.00,
+    "thumbnail": "https://unsplash.com",
+    "isActive": false
+  },
+  {
+    "category": "6b0b11d0128941f7a2b72738",
+    "name": "Insulated Stainless Steel Bottle",
+    "slug": "insulated-stainless-steel-bottle",
+    "description": "Double-wall vacuum insulated bottle keeping drinks cold for 24 hours.",
+    "price": 28.00,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11d0128941f7a2b72738",
+    "name": "Ceramic Pour-Over Coffee Maker",
+    "slug": "ceramic-pour-over-coffee-maker",
+    "description": "Handcrafted ceramic dripper and glass carafe for manual brewing.",
+    "price": 32.50,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11d0128941f7a2b72738",
+    "name": "Organic Bamboo Cutting Board",
+    "slug": "organic-bamboo-cutting-board",
+    "description": "Thick, knife-friendly kitchen chopping board with juice groove.",
+    "price": 29.99,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11d0128941f7a2b72738",
+    "name": "Modern LED Desk Lamp",
+    "slug": "modern-led-desk-lamp",
+    "description": "Adjustable eye-care LED lamp with touch dimmer and warm/cool modes.",
+    "price": 42.00,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11d0128941f7a2b72738",
+    "name": "Scented Soy Wax Candle",
+    "slug": "scented-soy-wax-candle",
+    "description": "Hand-poured cedarwood and vanilla candle with 45-hour burn time.",
+    "price": 18.50,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11d7128941f7a2b72739",
+    "name": "Non-Slip TPE Yoga Mat",
+    "slug": "non-slip-tpe-yoga-mat",
+    "description": "6mm high-density cushioned exercise mat with carrying strap.",
+    "price": 34.99,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11d7128941f7a2b72739",
+    "name": "Adjustable Dumbbell Pair",
+    "slug": "adjustable-dumbbell-pair",
+    "description": "Space-saving home workout weights for strength training.",
+    "price": 75.00,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11d7128941f7a2b72739",
+    "name": "Running Sneakers",
+    "slug": "running-sneakers",
+    "description": "Lightweight breathable mesh running shoes with responsive foam sole.",
+    "price": 89.99,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  },
+  {
+    "category": "6b0b11d7128941f7a2b72739",
+    "name": "High-Density Foam Muscle Roller",
+    "slug": "high-density-foam-muscle-roller",
+    "description": "18-inch textured recovery roller for post-workout muscle relief.",
+    "price": 27.50,
+    "thumbnail": "https://unsplash.com",
+    "isActive": true
+  }
+]

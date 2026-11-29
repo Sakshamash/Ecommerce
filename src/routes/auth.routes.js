@@ -8,5 +8,9 @@ const router=express.Router();
 router.post("/register",validateRegister,registerUser)
 router.post("/login",validateLogin,loginUser)
 router.get("/getme",authMiddleware, getme);
+router.get("/logout",authMiddleware, (req, res) => {
+  res.clearCookie("token");
+  res.status(200).json({ message: "Logged out successfully" });
+});
 
 module.exports=router

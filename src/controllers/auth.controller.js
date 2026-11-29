@@ -6,7 +6,7 @@ const bcrypt=require("bcrypt")
 const registerUser=async (req,res)=>{
  
     try{
-    const {name,email,password,phone}=req.body
+    const {name,email,password,phone,role}=req.body
 
         if (!name || !email || !password) {
       return res.status(400).json({ message: 'Please fill all required fields' });
@@ -20,13 +20,14 @@ const registerUser=async (req,res)=>{
     }
 
 
-    const newuser=await User.create({name,email,password,phone});
+    const newuser=await User.create({name,email,password,phone,role});
 
     return res.status(201).json({
         message:"User registered successfully",
         user:newuser.name,
         email:newuser.email,
-        phone:newuser.phone
+        phone:newuser.phone,
+        role:newuser.role
     })
 }
     catch(error){
