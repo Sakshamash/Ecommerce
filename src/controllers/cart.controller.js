@@ -1,5 +1,5 @@
 const Cart = require("../models/cart.model");
-const Product = require("../models/product.model"); // Adjust path to your Product model
+const {product:Product} = require("../models/product.model"); // Adjust path to your Product model
 
 // Helper: Formats items, flags unavailable/out-of-stock products, and calculates server total
 const formatCartResponse = (cart) => {
@@ -110,7 +110,7 @@ const addToCart = async (req, res) => {
     }
 
     const product = await Product.findOne({ _id: productId, isDeleted: false });
-    if (!product) {
+    if (!Product) {
       return res.status(404).json({ message: "Product not found or unavailable" });
     }
 
@@ -125,12 +125,6 @@ const addToCart = async (req, res) => {
         existingItemIndex !== -1
           ? existingCart.items[existingItemIndex].quantity + quantity
           : quantity;
-
-      if (newQuantity > product.stock) {
-        return res.status(400).json({
-          message: `Cannot add item. Only ${product.stock} left in stock.`,
-        });
-      }
 
       if (existingItemIndex !== -1) {
         existingCart.items[existingItemIndex].quantity = newQuantity;

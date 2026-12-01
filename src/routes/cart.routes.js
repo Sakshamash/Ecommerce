@@ -4,7 +4,6 @@ const router=express.Router();
 
 const { addToCart, getCart, removeFromCart, updateCart, clearCart } = require("../controllers/cart.controller");
 const authMiddleware = require("../middleware/auth.middleware");
-const adminMiddleware = require("../middleware/adminMiddleware");
 
 router.get("/", authMiddleware,getCart);
 router.post("/", authMiddleware, addToCart);
